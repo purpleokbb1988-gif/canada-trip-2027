@@ -3468,7 +3468,7 @@ function renderDays(sub){
  const v=$('#v-days');const i=sub?idx(sub):-1;
  if(i>=0){v.innerHTML=dayLayout(i,{});return}
  v.innerHTML=`${pageHead('plan','ITINERARY','15 天 · 温哥华 ⇄ 落基山','15 days · Vancouver ⇄ the Rockies','琥珀色数字是待确认项数。点开每天查看时间线、住宿与景点导览。','Amber numbers count items still to confirm. Open a day for its timeline, stay and place guides.')}
- <div class="section" style="margin-top:16px;max-width:760px"><p class="notice">${L('历史导览预览沿用旧版网页路线。2 月 10 日维多利亚渡轮及挪到其他日期的温哥华备选，请以最新行程 Markdown 为准。','This guide preview uses the earlier web itinerary. See the latest itinerary Markdown for the Feb 10 Victoria ferry trip and relocated Vancouver alternatives.')}</p><div style="margin-top:16px">${dayList(-1)}</div></div>`;
+ <div class="section" style="margin-top:16px;max-width:760px"><div style="margin-top:16px">${dayList(-1)}</div></div>`;
 }
 let redraw=null;
 function renderMap(sub){
