@@ -1,5 +1,5 @@
 /* Offline support for the trip H5. The page is one self-contained file. */
-const CACHE = 'canada-h5-3068f0c5c096';
+const CACHE = 'canada-h5-2617a782cd32';
 const CORE = ['./', './index.html', './manifest.webmanifest'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
